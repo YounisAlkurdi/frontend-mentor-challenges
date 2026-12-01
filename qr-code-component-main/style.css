@@ -1,0 +1,99 @@
+:root{
+    /*Color for (style-guide.md / figma)*/
+    --color-slate-900: hsl(218, 44%, 22%);
+    --color-slate-500: hsl(216, 15%, 48%);
+    --color-slate-300: hsl(212, 45%, 89%);
+    --color-white: hsl(0, 0%, 100%);
+    
+    /* Typography */
+    --font-sans: "Outfit", sans-serif;
+    --text-preset-1: 22px;
+    --text-preset-2: 15px;
+    --weight-bold: 700;
+    --weight-regular: 400;
+
+    /* Spacing */
+    --space-200: 16px;
+    --space-300: 24px;
+    --space-500: 40px;
+
+    /* Radii & Shadow */
+    --radius-card: 20px;
+    --radius-qr: 10px;
+}
+
+*,
+*::after,
+*::before{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:var(--space-300);
+
+    min-height: 100dvb;
+    padding:var(--space-200);
+
+    background-color:var(--color-slate-300);
+
+    font-family: var(--font-sans);
+    font-size: var(--text-preset-2);
+    font-weight: var(--weight-regular);
+    line-height: 1.4;
+    letter-spacing: 0.2px;
+    color: var(--color-slate-500);
+
+}
+
+.card{
+    width: 100%;
+    max-width: 320px;
+    padding: var(--space-200) var(--space-200) var(--space-500);
+
+    background-color: var(--color-white);
+    border-radius: var(--radius-card);
+
+    text-align: center;
+}
+
+.card-qr{
+    width:100%;
+    height: auto;
+    margin-bottom: var(--space-300);
+    aspect-ratio:1/1;
+
+    border-radius: var(--radius-qr);
+    object-fit: cover;
+}
+
+.card-title{
+    margin-bottom: var(--space-200);
+    padding-inline: var(--space-200);
+
+    font-size: var(--text-preset-1);
+    font-weight: var(--weight-bold);
+    line-height: 1.2;
+    letter-spacing: 0;
+    color: var(--space-200);
+
+}
+
+.card-description{
+    padding-inline: var(--space-200);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: var(--color-slate-900);
+}
+
+.attribution-link {
+  color: hsl(228, 45%, 44%);
+}
